@@ -1,6 +1,6 @@
 ## Dashboard Preview
 
-![Dashboard]([images/dashboard.png](https://github.com/marufgrafx/Bike-Buyer-Analysis-Excel-Dashboard/blob/04dbf6546cc5d1138820bd4f35cacb1889338774/Dashboard%20Project%201.png)
+![Dashboard](https://github.com/marufgrafx/Bike-Buyer-Analysis-Excel-Dashboard/blob/81084b75215b3f8ddb2488514cf5b0c22cecb288/Dashboard%20Project%201.png)
 
 # Bike Buyer Analysis - Excel Dashboard
 
